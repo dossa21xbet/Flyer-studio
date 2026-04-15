@@ -1,0 +1,37 @@
+{
+  "id": "com.flyerstudiopro.generator",
+  "name": "Flyer Studio Pro Generator",
+  "version": "1.0.0",
+  "manifestVersion": 5,
+  "host": [
+    {
+      "app": "PS",
+      "minVersion": "23.0.0"
+    }
+  ],
+  "entrypoints": [
+    {
+      "type": "panel",
+      "id": "flyerStudioPanel",
+      "label": {
+        "default": "Flyer Studio Pro"
+      },
+      "minimumSize": { "width": 380, "height": 600 },
+      "maximumSize": { "width": 1200, "height": 1200 },
+      "preferredDockedSize": { "width": 420, "height": 800 },
+      "icons": [
+        { "width": 23, "height": 23, "path": "icons/icon_23.png", "scale": [1, 2] },
+        { "width": 48, "height": 48, "path": "icons/icon_48.png", "scale": [1, 2] }
+      ]
+    }
+  ],
+  "requiredPermissions": {
+    "localFileSystem": "fullAccess",
+    "network": {
+      "domains": ["https://api.remove.bg", "https://api.openai.com", "allow-all"]
+    },
+    "clipboard": "readAndWrite",
+    "ipc": { "enablePluginCommunication": true },
+    "allowCodeGenerationFromStrings": true
+  }
+}
